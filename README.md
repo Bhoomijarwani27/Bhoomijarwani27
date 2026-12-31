@@ -1,109 +1,127 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # Hey, I'm Bhoomi 👋
 
-### Full-Stack Developer in Progress · BCA Student · Problem Solver
+### Full-Stack Developer | Problem Solver | Open Source Enthusiast
 
-I build web applications, explore AI, and strengthen my problem-solving skills through DSA.
+Building things, solving problems, and learning by doing.
 
-<br/>
+I enjoy turning ideas into applications, exploring AI-powered solutions, and improving my problem-solving skills through DSA.
 
-<a href="https://github.com/Bhoomijarwani27">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://linkedin.com/in/bhoomijarwani">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-<a href="mailto:bhoomijarwani2006@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+\<br/>
 
-</div>
+\<a href="[https://github.com/Bhoomijarwani27](https://github.com/Bhoomijarwani27)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://linkedin.com/in/bhoomijarwani](https://linkedin.com/in/bhoomijarwani)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://x.com/bhoomi_jarwani\_](https://x.com/bhoomi_jarwani_)">   \<img src="[https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge\&logo=x\&logoColor=white)" /> \</a> \<a href="mailto\:bhoomijarwani2006\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\</div>
 
 ---
 
-## ✦ About Me
+## 👩🏻‍💻 About Me
 
-- 🎓 Pursuing **Bachelor of Computer Applications (BCA)**.
-- 💻 Exploring full-stack development with **React, Next.js, Node.js, and databases**.
-- 🧠 Practicing **Data Structures and Algorithms in C++**.
-- 🤖 Interested in building applications powered by AI.
-- 🚀 Focused on continuous learning, meaningful projects, and open-source contributions.
+- 🎓 BCA student passionate about software development.
+- 💻 Building full-stack applications with modern technologies.
+- 🧠 Strengthening problem-solving skills through DSA in C++.
+- 🤖 Exploring AI integration and practical AI-powered applications.
+- 🌱 Learning system design, backend development, and software engineering.
+- 🚀 Interested in open source, collaboration, and building products that solve real problems.
+
+**My approach:** Learn → Build → Break → Debug → Improve.
 
 ---
 
-## 🛠️ Technologies & Tools
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## ⚡ Tech Stack
 
 ### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php" alt="Programming Languages"/>
-</p>
 
-### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend Technologies"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php)" />
+\</p>
 
-</td>
-<td width="50%" valign="top">
+### Frontend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" />
+\</p>
 
 ### Backend & Databases
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,mongodb,supabase,prisma" alt="Backend and Databases"/>
-</p>
 
-### Development Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,npm,vscode,notion" alt="Development Tools"/>
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,mongodb,supabase,prisma](https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,mongodb,supabase,prisma)" /> \</p>
 
-</td>
-</tr>
-</table>
+### Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,npm,vscode,notion,docker,vercel](https://skillicons.dev/icons?i=git,github,postman,npm,vscode,notion,docker,vercel)" />
+\</p>
 
 ---
 
-## 📈 GitHub Overview
+## 🚀 Featured Project
 
-<div align="center">
+### Hirefy – AI Career Platform
 
-<a href="https://github.com/Bhoomijarwani27">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bhoomijarwani27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-</a>
-<a href="https://github.com/Bhoomijarwani27">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomijarwani27&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</a>
+An AI-powered career platform designed to help candidates navigate their job search.
 
-</div>
+**Key features:**
 
-# 🔥 GitHub Contribution Streak
+- Resume creation and PDF parsing.
+- AI-powered job matching.
+- Personalized career roadmaps.
+- Recruiter and candidate workflows.
 
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com/?user=Bhoomijarwani27&theme=dark&hide_border=true&border_radius=10&timezone=Asia%2FKolkata"
-    alt="GitHub Contribution Streak"
-  />
-</p>
+**Built with:** Next.js, TypeScript, Tailwind CSS, Supabase, Prisma, and Gemini AI.
 
-## 🌐 Find Me Online
+🔗 [Explore Hirefy](https://github.com/Bhoomijarwani27/hirefy-ai-career-platform)
 
-<div align="center">
+---
 
-<a href="https://instagram.com/bhoomi_jarwani_">Instagram</a> ·
-<a href="https://linkedin.com/in/bhoomijarwani">LinkedIn</a> ·
-<a href="https://x.com/bhoomi_jarwani_">X / Twitter</a> 
-<a href="mailto:bhoomijarwani2006@gmail.com">Email</a>
+## 🧠 Problem Solving
 
-<br/><br/>
+I regularly practice Data Structures and Algorithms using C++.
 
-<img src="https://komarev.com/ghpvc/?username=Bhoomijarwani27&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile Views"/>
+- Arrays & Strings
+- Two Pointers & Sliding Window
+- Binary Search
+- Linked Lists
+- Trees & Graphs
+- Dynamic Programming
+- Recursion & Backtracking
 
-<br/><br/>
+🔗 [LeetCode Profile](https://leetcode.com/)
 
-*Building skills today. Creating impact tomorrow.*
+---
 
-</div>
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Bhoomijarwani27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Bhoomijarwani27\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomijarwani27&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomijarwani27\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="80%" src="[https://streak-stats.demolab.com/?user=Bhoomijarwani27&theme=tokyonight&hide_border=true&border_radius=10&timezone=Asia%2FKolkata](https://streak-stats.demolab.com/?user=Bhoomijarwani27\&theme=tokyonight\&hide_border=true\&border_radius=10\&timezone=Asia%2FKolkata)" />
+
+\</div>
+
+---
+
+## 🌐 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://linkedin.com/in/bhoomijarwani](https://linkedin.com/in/bhoomijarwani)">LinkedIn\</a> ·
+\<a href="[https://x.com/bhoomi_jarwani\_](https://x.com/bhoomi_jarwani_)">X / Twitter\</a> ·
+\<a href="[https://instagram.com/bhoomi_jarwani\_](https://instagram.com/bhoomi_jarwani_)">Instagram\</a> ·
+\<a href="mailto\:bhoomijarwani2006\@gmail.com">Email\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=Bhoomijarwani27&style=flat-square&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Bhoomijarwani27\&style=flat-square\&color=7C3AED\&label=PROFILE+VIEWS)" />
+
+\<br/>\<br/>
+
+### "Consistency turns curiosity into capability."
+
+\</div>
+
