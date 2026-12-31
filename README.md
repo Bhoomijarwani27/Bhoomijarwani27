@@ -84,7 +84,6 @@ I build web applications, explore AI, and strengthen my problem-solving skills t
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Bhoomijarwani27&theme=dark&hide_border=true&border_radius=10&timezone=Asia%2FKolkata"
     alt="GitHub Contribution Streak"
   />
 </p>
